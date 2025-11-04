@@ -1,3 +1,34 @@
+# Build çıktı klasörleri
+[Bb]in/
+[Oo]bj/
+/Debug/
+/Release/
+[Bb]uild/
+
+# VS/IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Günlükler ve semboller
+*.log
+*.tlog
+*.pdb
+*.mdb
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Diğer
+[Tt]est[Rr]esult*/
+*.cache
+_ReSharper*/
+.idea/
+
  bin/
 obj/
 *.user
